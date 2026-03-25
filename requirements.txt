@@ -1,0 +1,19 @@
+# Core data stack
+pandas>=3.0
+numpy>=2.0
+pyarrow>=18.0          # >=18 required — earlier versions conflict with pandas 3.x
+
+# Machine learning
+scikit-learn>=1.5
+xgboost>=2.0
+imbalanced-learn>=0.12 # SMOTE — gracefully skipped if unavailable
+
+# Interpretability
+shap>=0.46
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Utilities
+joblib>=1.3
