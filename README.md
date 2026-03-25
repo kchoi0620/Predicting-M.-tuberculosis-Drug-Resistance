@@ -12,7 +12,7 @@
 
 ## About Me & Motivation
 
-I am a former medical student who left medical school with $400,000 in student debt. After two years of unemployment, I decided to rebuild myself through self-study in data science and machine learning.
+I decided to rebuild myself through self-study in data science and machine learning.
 
 Before leaving medicine, I spent years in the lab physically running MGIT phenotypic drug susceptibility tests for tuberculosis. I watched cultures incubate for weeks, waited for results that came back too late, and saw firsthand how that diagnostic delay affected clinical decisions. That frustration never left me.
 
@@ -155,11 +155,8 @@ TB Drug Resistance Prediction/
 ---
 
 ## Closing
-
-Two years of unemployment. $400,000 in debt. A lot of time to think about what I actually wanted to do.
-
-The answer was this: take the biology I learned across years of wet-lab work and use it to build something that actually solves the problem I saw every day in the TB lab - slow diagnosis, delayed treatment, missed resistance.
+Take the biology I learned across years of wet-lab work and use it to build something that actually solves the problem I saw every day in the TB lab -> slow diagnosis, delayed treatment, missed resistance.
 
 This project will not replace a clinical microbiologist. But if it can help a clinician in a high-burden setting get a faster, more confident answer about whether a patient is carrying a resistant strain, then it was worth building.
 
-**Kyung Bae Choi** | [GitHub](https://github.com/ckb06)
+**Kyung Bae Choi** | [GitHub](https://github.com/kchoi0620)
